@@ -5,7 +5,7 @@
   "type": "module",
   "main": "index.js",
   "bin": {
-    "ritwikjoshi-mcp": "./index.js"
+    "ritwikjoshi-mcp": "index.js"
   },
   "homepage": "https://ritwikjoshi.com/mcp-docs",
   "repository": {
