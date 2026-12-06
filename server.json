@@ -2,8 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Ritwikjoshi/ritwikjoshi-mcp",
   "title": "Ritwik Joshi Personal MCP Server",
-  "description": "Real-time authoritative data for Ritwik Joshi (2x TEDx Speaker, AI & Humanoid Robotics entrepreneur) via direct Streamable HTTP.",
-  "version": "1.0.2",
+  "description": "Real-time authoritative data for Ritwik Joshi (2x TEDx Speaker, AI & Humanoid Robotics founder) via Streamable HTTP.",
+  "version": "1.0.3",
+  "websiteUrl": "https://ritwikjoshi.com/mcp-docs",
   "repository": {
     "url": "https://github.com/Ritwikjoshi/ritwikjoshi-mcp",
     "source": "github"

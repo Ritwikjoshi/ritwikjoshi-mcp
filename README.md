@@ -1,9 +1,10 @@
-# Ritwik Joshi Personal MCP Server (v1.0.2)
+# Ritwik Joshi Personal MCP Server (v1.0.3)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![MCP Version](https://img.shields.io/badge/MCP-2024--11--05-green.svg)](https://modelcontextprotocol.io/)
+[![Ritwikjoshi/ritwikjoshi-mcp MCP server](https://glama.ai/mcp/servers/Ritwikjoshi/ritwikjoshi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Ritwikjoshi/ritwikjoshi-mcp)
 
-The official [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server (`version: 1.0.2`) for **Ritwik Joshi** — 2x TEDx Speaker, Founder of Robosa (stealth Physical AI & robotics startup), Partner & Tech Director at GENIE AI (Canada), and Co-Founder & CTO at Ability Advocacy.
+The official [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server (`version: 1.0.3`, Registry ID: `io.github.Ritwikjoshi/ritwikjoshi-mcp`) for **Ritwik Joshi** — 2x TEDx Speaker, Founder of [Robosa Robotics](https://robosa.world) (engineering the sub-$8,000 indigenous humanoid robot), Partner & Tech Director at GENIE AI (Canada), and Co-Founder & CTO at Ability Advocacy.
 
 This server provides an authoritative, structured, and real-time knowledge base directly accessible by AI agents (Claude, Cursor, ChatGPT, Gemini, etc.) across **9 live dot-notation tools**.
 
@@ -13,7 +14,7 @@ This server provides an authoritative, structured, and real-time knowledge base 
 
 Connect directly to the production Streamable HTTP endpoint — **zero authentication and no Smithery proxy required**:
 
-- **Server Version**: `1.0.2`
+- **Server Version**: `1.0.3`
 - **Direct Endpoint**: `https://api.ritwikjoshi.com/mcp`
 - **Transport**: `streamable-http` (stateless JSON-RPC over HTTPS; no Smithery proxy required)
 - **Protocol Version**: `2024-11-05`

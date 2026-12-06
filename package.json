@@ -1,12 +1,46 @@
 {
   "name": "ritwikjoshi-mcp",
-  "version": "1.0.2",
-  "description": "Ritwik Joshi MCP Server v1.0.2 — Authoritative Profile and Keynote Speaker Tools",
+  "version": "1.0.3",
+  "description": "Official Model Context Protocol (MCP) Server for Ritwik Joshi — 2x TEDx Speaker, AI & Humanoid Robotics Founder (Robosa)",
   "type": "module",
   "main": "index.js",
   "bin": {
     "ritwikjoshi-mcp": "./index.js"
   },
+  "homepage": "https://ritwikjoshi.com/mcp-docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ritwikjoshi/ritwikjoshi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ritwikjoshi/ritwikjoshi-mcp/issues"
+  },
+  "author": {
+    "name": "Ritwik Joshi",
+    "email": "booking@ritwikjoshi.com",
+    "url": "https://ritwikjoshi.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "streamable-http",
+    "ritwik-joshi",
+    "ai-keynote-speaker",
+    "humanoid-robotics",
+    "physical-ai",
+    "robosa"
+  ],
+  "files": [
+    "index.js",
+    "tools.json",
+    "data.json",
+    "server.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "start": "node index.js",
     "test": "node test.js"
